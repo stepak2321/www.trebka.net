@@ -30,14 +30,14 @@ function seed() {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   bg = cv().getPropertyValue('--bg').trim();
   const dark = isDark();
-  line = dark ? 'rgba(91,131,255,.55)' : 'rgba(61,107,255,.4)';
+  line = `rgba(${cv().getPropertyValue('--lines').trim()},${dark ? .7 : .6})`;
   ctx.globalAlpha = 1; ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   pts = Array.from({ length: Math.round(w * h / 3200) }, () => ({ x: Math.random() * w, y: Math.random() * h }));
   if (still) for (let i = 0; i < 300; i++) tick();
 }
 
 function tick() {
-  ctx.globalAlpha = .035; ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  ctx.globalAlpha = .022; ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   ctx.globalAlpha = 1; ctx.strokeStyle = line; ctx.lineWidth = 1; ctx.beginPath();
   for (const p of pts) {
     let a = angle(p.x, p.y);
