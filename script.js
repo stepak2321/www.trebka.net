@@ -57,4 +57,13 @@ header0.addEventListener('pointermove', e => { const b = canvas.getBoundingClien
 header0.addEventListener('pointerleave', () => { mouse.x = mouse.y = -9999; });
 addEventListener('resize', seed);
 seed();
-if (!still) (function loop() { tick(); requestAnimationFrame(loop); })();
+let visible = true;
+new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
+if (!still) (function loop() { if (visible && !document.hidden) tick(); requestAnimationFrame(loop); })();
+
+// cards fade in once as they scroll into view
+const cards = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15 });
+  cards.forEach((c, i) => { c.style.transitionDelay = (i % 3) * 80 + 'ms'; io.observe(c); });
+} else cards.forEach(c => c.classList.add('in'));
