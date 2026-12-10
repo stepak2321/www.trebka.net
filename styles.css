@@ -15,7 +15,7 @@ a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px;position:relative}
-h1,h2{margin:0;letter-spacing:-.025em;line-height:1.08}
+h1,h2{margin:0;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
 .skip{position:absolute;left:-999px;top:8px;z-index:10;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:8px;font-weight:700}
 .skip:focus{left:8px}
 
