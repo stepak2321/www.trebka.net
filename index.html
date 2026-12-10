@@ -1,81 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>trebka.net</title>
-  <meta name="description" content="stepak's corner of the internet: Rostr, a 3D minigolf game and other small projects.">
-  <meta name="author" content="stepak2321">
-  <meta name="theme-color" content="#0b0d14">
-  <meta property="og:title" content="trebka.net">
-  <meta property="og:description" content="Games and projects by stepak: Rostr, Minigolf 3D and more.">
-  <meta property="og:url" content="https://www.trebka.net">
-  <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="trebka.net">
-  <meta name="twitter:description" content="Games and projects by stepak: Rostr, Minigolf 3D and more.">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="styles.css?v=3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>trebka.net: games and tools by stepak</title>
+<meta name="description" content="Games and tools by stepak: Rostr, Minigolf 3D and other small projects.">
+<meta name="author" content="stepak2321">
+<meta name="theme-color" content="#0D0F15">
+<meta property="og:title" content="trebka.net">
+<meta property="og:description" content="Games and tools by stepak: Rostr, Minigolf 3D and other small projects.">
+<meta property="og:url" content="https://www.trebka.net">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap">
+<script>try{var m=localStorage.getItem("trebka-mode");if(m==="light"||m==="dark")document.documentElement.setAttribute("data-mode",m)}catch(e){}</script>
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
-  <header class="hero">
-    <canvas id="heroCanvas" aria-hidden="true"></canvas>
-    <div class="hero-inner">
-      <p class="eyebrow">stepak :3</p>
-      <h1>trebka<span>.net</span></h1>
-      <p class="tagline">Small games, tools and experiments.</p>
-      <a class="scroll" href="#projects">See projects ↓</a>
-    </div>
-  </header>
+<div class="top">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/"><span class="mark">T</span>trebka.net</a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a class="nav-gh" href="https://github.com/stepak2321">GitHub</a>
+        <button class="mode-btn" id="modeBtn" aria-label="Toggle light and dark mode">
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </nav>
+    </header>
 
-  <main>
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="grid">
-        <a class="tile" href="https://rostr.trebka.net" style="--a:#7c9cff;--b:#4a63d8">
-          <span class="icon">🧭</span>
-          <h3>Rostr</h3>
-          <p>Windows launcher for Roblox. See every server's players, ping and region before you join.</p>
-          <span class="tag">App</span>
-        </a>
-        <a class="tile" href="https://games.trebka.net/minigolf/" style="--a:#5ee077;--b:#1f9d55">
-          <span class="icon">⛳</span>
-          <h3>Minigolf 3D</h3>
-          <p>11 courses with water, ice, portals and moving barriers. Drag from the ball and let go.</p>
-          <span class="tag">Game</span>
-        </a>
-        <a class="tile" href="https://games.trebka.net" style="--a:#ffb830;--b:#e0731a">
-          <span class="icon">🎮</span>
-          <h3>Trebka Games</h3>
-          <p>The games hub: Rock-Paper-Scissors, Minigolf and more.</p>
-          <span class="tag">Hub</span>
-        </a>
-        <a class="tile" href="https://circle-playground.trebka.net" style="--a:#35e6ff;--b:#1b8fd0">
-          <span class="icon">⭕</span>
-          <h3>Circle Playground</h3>
-          <p>A sandbox full of bouncing circles.</p>
-          <span class="tag">Toy</span>
-        </a>
-        <a class="tile" href="https://github.com/stepak2321" style="--a:#c9d1d9;--b:#6e7681">
-          <span class="icon">🐙</span>
-          <h3>GitHub</h3>
-          <p>Source code for everything above.</p>
-          <span class="tag">Code</span>
-        </a>
+    <div class="hero">
+      <div>
+        <h1>Games and tools, made by stepak.</h1>
+        <p class="lead">A small collection of things I build for fun, from a Roblox server launcher to a 3D minigolf game.</p>
+        <div class="cta-row">
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn ghost" href="https://github.com/stepak2321">GitHub</a>
+        </div>
       </div>
-    </section>
 
-    <section class="about">
+      <div class="win" aria-label="Quick links">
+        <div class="bar"><i></i><i></i><i></i><span>trebka.net</span></div>
+        <div class="win-body">
+          <div class="srv-h"><span>Project</span><span>Type</span><span></span></div>
+          <a class="srv" style="--c:#5B83FF" href="https://rostr.trebka.net"><span class="p">Rostr</span><span class="r">Application</span><span class="join">Open</span></a>
+          <a class="srv" style="--c:#3DD68C" href="https://games.trebka.net/minigolf/"><span class="p">Minigolf 3D</span><span class="r">Game</span><span class="join">Play</span></a>
+          <a class="srv" style="--c:#F5B83D" href="https://games.trebka.net"><span class="p">Trebka Games</span><span class="r">Collection</span><span class="join">Open</span></a>
+          <a class="srv" style="--c:#F25C5C" href="https://circle-playground.trebka.net"><span class="p">Circle Playground</span><span class="r">Experiment</span><span class="join">Open</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section id="projects">
+    <div class="split">
+      <div>
+        <h2>Projects</h2>
+        <p class="intro">Everything lives on its own subdomain of trebka.net.</p>
+      </div>
+      <div>
+        <div class="item">
+          <h3>Rostr</h3>
+          <p>A Windows launcher for Roblox. See each server's players, ping and region before you join, hop to a new one in a click, and watch your game with a small overlay.</p>
+          <a class="link" href="https://rostr.trebka.net">rostr.trebka.net</a>
+        </div>
+        <div class="item">
+          <h3>Minigolf 3D</h3>
+          <p>Eleven courses with water, ice, portals, boost pads and moving barriers. Drag from the ball and release. Works with mouse or touch.</p>
+          <a class="link" href="https://games.trebka.net/minigolf/">games.trebka.net/minigolf</a>
+        </div>
+        <div class="item">
+          <h3>Trebka Games</h3>
+          <p>The games hub, with Rock-Paper-Scissors, Minigolf and more on the way.</p>
+          <a class="link" href="https://games.trebka.net">games.trebka.net</a>
+        </div>
+        <div class="item">
+          <h3>Circle Playground</h3>
+          <p>An interactive sandbox of bouncing circles.</p>
+          <a class="link" href="https://circle-playground.trebka.net">circle-playground.trebka.net</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
       <h2>About</h2>
-      <p>I'm stepak. I build games and small tools for fun. Everything lives on its own subdomain of trebka.net.</p>
-    </section>
-  </main>
+      <p>I'm stepak. I make games and small tools in my free time and put them online. The source for most of them is on GitHub.</p>
+    </div>
+  </section>
+</div>
 
-  <footer>
-    <span>© <span id="year">2026</span> trebka.net</span>
-    <span>stepak :3 since 2025</span>
-  </footer>
-
-  <script src="script.js?v=3"></script>
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> stepak</span>
+    <a href="https://github.com/stepak2321">github.com/stepak2321</a>
+  </div>
+</footer>
+<script src="script.js?v=5"></script>
 </body>
 </html>
