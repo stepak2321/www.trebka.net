@@ -1,130 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Modern interactive experience">
-    <meta name="keywords" content="Modern interactive experience owned by stepak :3">
-    <meta name="author" content="stepak2321">
-    <meta name="robots" content="index, follow">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="trebka.net">
-    <meta property="og:description" content="Modern interactive experience owned by stepak :3"">
-    <meta property="og:image" content="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?auto=format&fit=crop&w=1600&q=80">
-    <meta property="og:url" content="https://www.trebka.net">
-    <meta property="og:type" content="website">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="trebka.net">
-    <meta name="twitter:description" content="Modern interactive experience owned by stepak :3"">
-    <meta name="twitter:image" content="https://images.unsplash.com/photo-1495567720989-cebdbdd97913?auto=format&fit=crop&w=1600&q=80">
-    
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <title>trebka.net</title>
-    
-    <!-- External Resources -->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap">
-    <script src="https://kit.fontawesome.com/a2e0e6ad63.js" crossorigin="anonymous" defer></script>
-    
-    <!-- Styles -->
-    <link rel="stylesheet" href="styles.css?v=2">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>trebka.net</title>
+  <meta name="description" content="stepak's corner of the internet: Rostr, a 3D minigolf game and other small projects.">
+  <meta name="author" content="stepak2321">
+  <meta name="theme-color" content="#0b0d14">
+  <meta property="og:title" content="trebka.net">
+  <meta property="og:description" content="Games and projects by stepak: Rostr, Minigolf 3D and more.">
+  <meta property="og:url" content="https://www.trebka.net">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="trebka.net">
+  <meta name="twitter:description" content="Games and projects by stepak: Rostr, Minigolf 3D and more.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
-<body class="no-transition">
+<body>
+  <header class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+    <div class="hero-inner">
+      <p class="eyebrow">stepak :3</p>
+      <h1>trebka<span>.net</span></h1>
+      <p class="tagline">Small games, tools and experiments.</p>
+      <a class="scroll" href="#projects">See projects ↓</a>
+    </div>
+  </header>
 
-    <!-- Header with Canvas Animation -->
-    <header class="header">
-        <canvas id="animationCanvas" height="260" width="1371"></canvas>
-        <div class="header-content">
-            <h1 id="titleEgg">trebka.net</h1>
-        </div>
-    </header>
+  <main>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <a class="tile" href="https://rostr.trebka.net" style="--a:#7c9cff;--b:#4a63d8">
+          <span class="icon">🧭</span>
+          <h3>Rostr</h3>
+          <p>Windows launcher for Roblox. See every server's players, ping and region before you join.</p>
+          <span class="tag">App</span>
+        </a>
+        <a class="tile" href="https://games.trebka.net/minigolf/" style="--a:#5ee077;--b:#1f9d55">
+          <span class="icon">⛳</span>
+          <h3>Minigolf 3D</h3>
+          <p>11 courses with water, ice, portals and moving barriers. Drag from the ball and let go.</p>
+          <span class="tag">Game</span>
+        </a>
+        <a class="tile" href="https://games.trebka.net" style="--a:#ffb830;--b:#e0731a">
+          <span class="icon">🎮</span>
+          <h3>Trebka Games</h3>
+          <p>The games hub: Rock-Paper-Scissors, Minigolf and more.</p>
+          <span class="tag">Hub</span>
+        </a>
+        <a class="tile" href="https://c.trebka.net" style="--a:#ff7ad9;--b:#b43fd0">
+          <span class="icon">🔴</span>
+          <h3>c.trebka.net</h3>
+          <p>Another game of mine. Jump in and see.</p>
+          <span class="tag">Game</span>
+        </a>
+        <a class="tile" href="https://circle-playground.trebka.net" style="--a:#35e6ff;--b:#1b8fd0">
+          <span class="icon">⭕</span>
+          <h3>Circle Playground</h3>
+          <p>A sandbox full of bouncing circles.</p>
+          <span class="tag">Toy</span>
+        </a>
+        <a class="tile" href="https://github.com/stepak2321" style="--a:#c9d1d9;--b:#6e7681">
+          <span class="icon">🐙</span>
+          <h3>GitHub</h3>
+          <p>Source code for everything above.</p>
+          <span class="tag">Code</span>
+        </a>
+      </div>
+    </section>
 
-    <!-- Main Content -->
-    <main>
-        <!-- About Section -->
-        <section class="card">
-            <h2>About</h2>
-            <p>Modern interactive experience owned by stepak :3"</p>
-        </section>
+    <section class="about">
+      <h2>About</h2>
+      <p>I'm stepak. I build games and small tools for fun. Everything lives on its own subdomain of trebka.net.</p>
+    </section>
+  </main>
 
-        <!-- Update Log -->
-        <section class="card">
-            <h2>Update log</h2>
-            <p class="log-entry">[2026-01-15] Enhanced mobile support and touch controls</p>
-            <p class="log-entry">[2026-01-15] Improved responsive design</p>
-        </section>
+  <footer>
+    <span>© <span id="year">2026</span> trebka.net</span>
+    <span>stepak :3 since 2025</span>
+  </footer>
 
-        <!-- Secret Image -->
-        <section class="card image-card" id="imageSecret">
-            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80" alt="secret image">
-            <span class="hint">interaction detected</span>
-        </section>
-
-        <!-- Terminal -->
-        <section class="card terminal-container">
-            <div class="terminal-header">
-                <span class="terminal-title">Terminal</span>
-                <span class="terminal-controls">
-                    <button class="terminal-btn" id="clearTerminal" title="Close"></button>
-                    <button class="terminal-btn" id="minimizeTerminal" title="Minimize"></button>
-                </span>
-            </div>
-            <div class="terminal" id="terminalOutput">Last login: Fri Jan 17 2026 on tty1
-> system boot
-> integrity check ok
-> monitoring enabled</div>
-            <div class="terminal-input-line">
-                <span class="terminal-prompt">></span>
-                <input type="text" id="terminalInput" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="type 'help' for commands...">
-            </div>
-        </section>
-
-        <!-- System Info -->
-        <section class="card system-info">
-            <h2>System info</h2>
-            <div class="info-grid">
-                <div><span class="label">OS:</span> <span id="os-info">Unknown</span></div>
-                <div><span class="label">Browser:</span> <span id="browser-info">Unknown</span></div>
-                <div><span class="label">Resolution:</span> <span id="resolution-info">Unknown</span></div>
-                <div><span class="label">Uptime:</span> <span id="uptime-info">00:00:00</span></div>
-            </div>
-        </section>
-
-        <!-- Command Buttons -->
-        <section class="card commands">
-            <h2>Available commands</h2>
-            <div class="command-list">
-                <button class="cmd-btn" data-cmd="help">help</button>
-                <button class="cmd-btn" data-cmd="status">status</button>
-                <button class="cmd-btn" data-cmd="clear">clear</button>
-                <button class="cmd-btn" data-cmd="scan">scan</button>
-                <button class="cmd-btn" data-cmd="ping">ping</button>
-                <button class="cmd-btn" data-cmd="joke">joke</button>
-                <button class="cmd-btn" data-cmd="fortune">fortune</button>
-                <button class="cmd-btn" data-cmd="hack">hack</button>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <span>© trebka.net</span>
-        <span class="dim">stepak :3 since 2025</span>
-    </footer>
-
-    <!-- Secret Overlay -->
-    <div id="secretOverlay"><p>ADMIN MODE ENABLED</p></div>
-
-    <!-- Audio Elements -->
-    <audio id="hoverSound" src="https://assets.mixkit.co/sfx/preview/mixkit-click-melodic-tone-1129.mp3" preload="auto"></audio>
-    <audio id="secretSound" src="https://assets.mixkit.co/sfx/preview/mixkit-ominous-drone-227.mp3" preload="auto"></audio>
-    <audio id="ambientSound" src="https://assets.mixkit.co/music/preview/mixkit-dark-ambient-246.mp3" loop preload="none"></audio>
-
-    <!-- JavaScript -->
-    <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
